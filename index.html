@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aligarments — Contemporary Fashion &amp; Garments</title>
+    <meta
+      name="description"
+      content="Aligarments offers curated men's wear, women's fashion, and contemporary seasonal collections crafted for comfort, style, and everyday confidence."
+    />
+    <meta property="og:title" content="Aligarments — Contemporary Fashion &amp; Garments" />
+    <meta
+      property="og:description"
+      content="Aligarments offers curated men's wear, women's fashion, and contemporary seasonal collections crafted for comfort, style, and everyday confidence."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#1C1C1C" />
+
+    <!-- Editorial Google Fonts: Playfair Display, DM Sans, Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Montserrat:wght@500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Sticky Header Stack: Slim Announcement Bar + Navigation -->
+    <div class="top-chrome" id="top-chrome">
+      <!-- A. Announcement Bar -->
+      <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Promotional announcement">
+        <div class="container announcement-inner">
+          <p class="announcement-text">
+            <span>Discover Your Style</span>
+            <span class="sep" aria-hidden="true">|</span>
+            <span>Explore Our Latest Collection</span>
+            <span class="sep hide-mobile" aria-hidden="true">|</span>
+            <span class="hide-mobile">Crafted Since 2015</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- B. Navigation Bar / Header -->
+      <header class="site-header" id="site-header">
+        <div class="container header-inner">
+          <a href="#home" class="brand-wordmark" aria-label="Aligarments Home">Aligarments</a>
+
+          <nav class="primary-nav" aria-label="Primary navigation">
+            <ul class="nav-list">
+              <li><a href="#home" class="nav-link is-active">Home</a></li>
+              <li><a href="#collections" class="nav-link">Collection</a></li>
+              <li><a href="#about" class="nav-link">About Us</a></li>
+              <li><a href="#owner" class="nav-link">Owner</a></li>
+              <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="header-actions">
+            <a href="#contact" class="header-cta">Inquire Now</a>
+
+            <button
+              type="button"
+              class="menu-toggle"
+              id="menu-toggle"
+              aria-label="Open menu"
+              aria-controls="mobile-drawer"
+              aria-expanded="false"
+            >
+              <span class="menu-line"></span>
+              <span class="menu-line"></span>
+              <span class="menu-line"></span>
+            </button>
+          </div>
+        </div>
+      </header>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-backdrop" id="mobile-backdrop" hidden></div>
+    <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation" aria-hidden="true">
+      <div class="mobile-drawer-header">
+        <span class="mobile-drawer-brand">Aligarments</span>
+        <button type="button" class="icon-close" id="mobile-close" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+      <nav aria-label="Mobile links">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="#collections" class="mobile-nav-link">Collection</a></li>
+          <li><a href="#about" class="mobile-nav-link">About Us</a></li>
+          <li><a href="#owner" class="mobile-nav-link">Owner</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <p class="mobile-store-meta">Est. 2015 · Men's, Women's &amp; Contemporary Wear</p>
+        <a href="#contact" class="btn btn-gold btn-full mobile-nav-link">Visit Store &amp; Inquire</a>
+      </div>
+    </aside>
+
+    <main id="main-content">
+      <!-- C. Hero Section -->
+      <section class="hero-section" id="home" aria-labelledby="hero-heading">
+        <div class="hero-ambient" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow hero-animate" style="--delay: 80ms;">Signature Collection · Est. 2015</p>
+            <h1 class="hero-title hero-animate" id="hero-heading" style="--delay: 160ms;">
+              Style That Defines You.
+            </h1>
+            <p class="hero-subtitle hero-animate" style="--delay: 240ms;">
+              Discover timeless fashion, effortless elegance, and clothing that reflects your personality.
+            </p>
+            <div class="hero-cta-group hero-animate" style="--delay: 320ms;">
+              <a href="#collections" class="btn btn-gold">Explore Collection</a>
+              <a href="#about" class="btn btn-outline-light">Discover More</a>
+            </div>
+            <div class="hero-proof hero-animate" style="--delay: 400ms;">
+              <span class="proof-item">Curated Menswear</span>
+              <span class="proof-sep" aria-hidden="true">/</span>
+              <span class="proof-item">Women's Ensembles</span>
+              <span class="proof-sep" aria-hidden="true">/</span>
+              <span class="proof-item">Everyday Classics</span>
+            </div>
+          </div>
+
+          <!-- Editorial Showcase Mosaic using the real Aligarments store photography -->
+          <div class="hero-gallery hero-animate" style="--delay: 220ms;">
+            <figure class="hero-frame hero-frame-main">
+              <div class="img-shell">
+                <img
+                  src="/assets/aistudio/image_32b808b8.png"
+                  alt="Ali Garments flagship showroom exterior illuminated at dusk, established since 2015"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="frame-caption">Flagship Showroom · Since 2015</figcaption>
+            </figure>
+
+            <div class="hero-frame-pair">
+              <figure class="hero-frame hero-frame-sub">
+                <div class="img-shell">
+                  <img
+                    src="/assets/aistudio/image_119bd418.png"
+                    alt="Women's mannequins displaying floral dresses and embroidered co-ord sets inside Aligarments"
+                    referrerpolicy="no-referrer"
+                  />
+                </div>
+                <figcaption class="frame-caption">Women's Edit</figcaption>
+              </figure>
+
+              <figure class="hero-frame hero-frame-sub">
+                <div class="img-shell">
+                  <img
+                    src="/assets/aistudio/image_8470ca5f.png"
+                    alt="Mr. Ali Garments menswear lookbook display featuring tailored casual white shirt"
+                    referrerpolicy="no-referrer"
+                  />
+                </div>
+                <figcaption class="frame-caption">Men's Studio</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <a href="#collections" class="scroll-indicator" aria-label="Scroll to explore collections">
+          <span class="scroll-text">Scroll</span>
+          <span class="scroll-line" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <!-- D. Explore Our Collection (Pure Lookbook Showcase — No Categories or Filters) -->
+      <section class="section section-ivory" id="collections" aria-labelledby="collections-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Curated Wardrobes</p>
+            <h2 class="section-title" id="collections-heading">Explore Our Collection</h2>
+            <p class="section-lead">
+              Thoughtfully selected silhouettes for everyday wear, contemporary outings, and celebratory moments.
+            </p>
+          </div>
+
+          <div class="lookbook-grid" id="lookbook-grid">
+            <article class="lookbook-card reveal" data-category="men" style="--stagger: 0ms;">
+              <div class="lookbook-media img-shell">
+                <img
+                  src="/assets/aistudio/image_8470ca5f.png"
+                  alt="Classic Casual Shirt from Aligarments menswear collection"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="pos-shirt"
+                />
+              </div>
+              <div class="lookbook-body">
+                <p class="lookbook-meta">Men's Wear · Tailored</p>
+                <h3 class="lookbook-title">Classic Casual Shirt</h3>
+                <p class="lookbook-desc">
+                  Crisp cotton-linen casual styling with a clean collar and breathable all-day comfort.
+                </p>
+              </div>
+            </article>
+
+            <article class="lookbook-card reveal" data-category="men" style="--stagger: 80ms;">
+              <div class="lookbook-media img-shell">
+                <img
+                  src="/assets/aistudio/image_3c69cb00.png"
+                  alt="Premium Cotton T-Shirt displayed on the Aligarments boutique wall"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="pos-left"
+                />
+              </div>
+              <div class="lookbook-body">
+                <p class="lookbook-meta">Men's Wear · Casual</p>
+                <h3 class="lookbook-title">Premium Cotton T-Shirt</h3>
+                <p class="lookbook-desc">
+                  Soft combed cotton crewneck silhouettes with relaxed shoulders and refined tonal detailing.
+                </p>
+              </div>
+            </article>
+
+            <article class="lookbook-card reveal" data-category="women" style="--stagger: 160ms;">
+              <div class="lookbook-media img-shell">
+                <img
+                  src="/assets/aistudio/image_119bd418.png"
+                  alt="Elegant Women's Dress showcased on boutique mannequins at Aligarments"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="pos-left"
+                />
+              </div>
+              <div class="lookbook-body">
+                <p class="lookbook-meta">Women's Wear · Dresses</p>
+                <h3 class="lookbook-title">Elegant Women's Dress</h3>
+                <p class="lookbook-desc">
+                  Pastel floral midi dress tailored with gentle gathering and airy drape for effortless grace.
+                </p>
+              </div>
+            </article>
+
+            <article class="lookbook-card reveal" data-category="men" style="--stagger: 240ms;">
+              <div class="lookbook-media img-shell">
+                <img
+                  src="/assets/aistudio/image_3c69cb00.png"
+                  alt="Modern Denim and Fleece Layer from Aligarments collection"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="pos-center"
+                />
+              </div>
+              <div class="lookbook-body">
+                <p class="lookbook-meta">Outerwear · Everyday</p>
+                <h3 class="lookbook-title">Modern Denim &amp; Hoodie Layer</h3>
+                <p class="lookbook-desc">
+                  Structured everyday layering pairing heavyweight fleece and washed denim textures.
+                </p>
+              </div>
+            </article>
+
+            <article class="lookbook-card reveal" data-category="women" style="--stagger: 320ms;">
+              <div class="lookbook-media img-shell">
+                <img
+                  src="/assets/aistudio/image_119bd418.png"
+                  alt="Botanical print Everyday Fashion Co-ord Set at Aligarments"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="pos-right"
+                />
+              </div>
+              <div class="lookbook-body">
+                <p class="lookbook-meta">Women's Wear · Co-ords</p>
+                <h3 class="lookbook-title">Everyday Fashion Co-ord Set</h3>
+                <p class="lookbook-desc">
+                  Botanical print shirt and tailored wide-leg ensemble crafted for day-to-evening versatility.
+                </p>
+              </div>
+            </article>
+
+            <article class="lookbook-card reveal" data-category="women men" style="--stagger: 400ms;">
+              <div class="lookbook-media img-shell">
+                <img
+                  src="/assets/aistudio/image_760c8ce2.png"
+                  alt="Aligarments signature heritage crest and festive apparel craftsmanship"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="lookbook-body">
+                <p class="lookbook-meta">Festive Edit · Heritage</p>
+                <h3 class="lookbook-title">Premium Embroidered Two-Piece</h3>
+                <p class="lookbook-desc">
+                  Signature festive wear tailored in rich fabrics with understated embroidery and clean lines.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- E. Promotional Banner -->
+      <section class="promo-banner" aria-labelledby="promo-heading">
+        <div class="container promo-grid reveal">
+          <div class="promo-copy">
+            <p class="section-kicker kicker-gold">Seasonal Showcase</p>
+            <h2 class="promo-title" id="promo-heading">Elevate Your Everyday Style</h2>
+            <p class="promo-text">Fashion that feels as good as it looks.</p>
+            <a href="#collections" class="btn btn-gold">Explore the Collection</a>
+          </div>
+
+          <figure class="promo-media">
+            <div class="img-shell">
+              <img
+                src="/assets/aistudio/image_32b808b8.png"
+                alt="Aligarments storefront showcasing men's, women's, and footwear collections"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <figcaption class="promo-caption">Visit our flagship storefront for personalized fitting &amp; styling.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- G. About Us Section -->
+      <section class="section section-ivory" id="about" aria-labelledby="about-heading">
+        <div class="container about-grid">
+          <div class="about-media-stack reveal">
+            <figure class="about-frame-primary img-shell">
+              <img
+                src="/assets/aistudio/image_760c8ce2.png"
+                alt="Mr. Ali Garments brass emblem wall inside the showroom"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </figure>
+            <figure class="about-frame-secondary img-shell">
+              <img
+                src="/assets/aistudio/image_119bd418.png"
+                alt="Curated garments displayed inside the Aligarments showroom"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </figure>
+          </div>
+
+          <div class="about-copy reveal" style="--stagger: 120ms;">
+            <p class="section-kicker">Heritage &amp; Philosophy</p>
+            <h2 class="section-title" id="about-heading">The Story of Aligarments</h2>
+            <p class="about-lead">
+              At Aligarments, we believe fashion is more than just clothing. It's an expression of personality,
+              confidence, and individuality. Our goal is to bring together style, comfort, and quality to help you
+              look and feel your best every day.
+            </p>
+
+            <div class="about-details" id="about-extra" hidden>
+              <p>
+                Established in 2015, Aligarments (also known in-store as Mr. Ali Garments) curates men's wear,
+                women's ensembles, seasonal casuals, and footwear under one roof. Every garment is selected for fabric
+                longevity, clean tailoring, and approachable luxury.
+              </p>
+            </div>
+
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="stat-value">Since 2015</span>
+                <span class="stat-label">Serving Modern Wardrobes</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">Men &amp; Women</span>
+                <span class="stat-label">Complete Multi-Category Fit</span>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="btn btn-dark"
+              id="know-more-btn"
+              aria-expanded="false"
+              aria-controls="about-extra"
+            >
+              Know More
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- H. Why Choose Us Section -->
+      <section class="section section-beige" id="why-us" aria-labelledby="why-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">The Aligarments Standard</p>
+            <h2 class="section-title" id="why-heading">Crafted With Purpose</h2>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card reveal" style="--stagger: 0ms;">
+              <div class="pillar-top">
+                <span class="pillar-index">01</span>
+                <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M12 3l7 4v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V7l7-4z" />
+                  <path d="M9 12l2 2 4-4" />
+                </svg>
+              </div>
+              <h3 class="pillar-title">Premium Quality</h3>
+              <p class="pillar-desc">Carefully selected fabrics and quality craftsmanship.</p>
+            </article>
+
+            <article class="pillar-card reveal" style="--stagger: 90ms;">
+              <div class="pillar-top">
+                <span class="pillar-index">02</span>
+                <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                </svg>
+              </div>
+              <h3 class="pillar-title">Latest Trends</h3>
+              <p class="pillar-desc">Fashion-forward styles for every occasion.</p>
+            </article>
+
+            <article class="pillar-card reveal" style="--stagger: 180ms;">
+              <div class="pillar-top">
+                <span class="pillar-index">03</span>
+                <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" />
+                </svg>
+              </div>
+              <h3 class="pillar-title">Comfort First</h3>
+              <p class="pillar-desc">Clothing designed for everyday comfort.</p>
+            </article>
+
+            <article class="pillar-card reveal" style="--stagger: 270ms;">
+              <div class="pillar-top">
+                <span class="pillar-index">04</span>
+                <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M12 21s-7-4.35-9-9.5C1.5 7.7 4.4 4.5 7.8 4.5c1.9 0 3.4 1 4.2 2.3.8-1.3 2.3-2.3 4.2-2.3 3.4 0 6.3 3.2 4.8 7-2 5.15-9 9.5-9 9.5z" />
+                </svg>
+              </div>
+              <h3 class="pillar-title">Customer Satisfaction</h3>
+              <p class="pillar-desc">We value every customer's experience.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- I. Customer Testimonials -->
+      <section class="section section-ivory" id="testimonials" aria-labelledby="testimonials-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Illustrative Patron Notes</p>
+            <h2 class="section-title" id="testimonials-heading">What Our Customers Say</h2>
+          </div>
+
+          <div class="testimonial-grid">
+            <article class="testimonial-card reveal" style="--stagger: 0ms;">
+              <div class="stars" aria-label="Rated 5 out of 5 stars">
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+              </div>
+              <blockquote class="testimonial-quote">
+                "The fabric weight and stitching on their casual shirts hold up wash after wash. Aligarments has become
+                my first stop before any family gathering or work travel."
+              </blockquote>
+              <footer class="testimonial-author">
+                <span class="author-name">Rohan Deshmukh</span>
+                <span class="author-meta">Menswear Patron · Sample Review</span>
+              </footer>
+            </article>
+
+            <article class="testimonial-card reveal" style="--stagger: 100ms;">
+              <div class="stars" aria-label="Rated 5 out of 5 stars">
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+              </div>
+              <blockquote class="testimonial-quote">
+                "I picked up a floral midi dress and a co-ord set for a weekend trip. Comfortable cuts, thoughtful
+                sizing, and genuinely helpful guidance in the store."
+              </blockquote>
+              <footer class="testimonial-author">
+                <span class="author-name">Ayesha Siddiqui</span>
+                <span class="author-meta">Women's Collection · Sample Review</span>
+              </footer>
+            </article>
+
+            <article class="testimonial-card reveal" style="--stagger: 200ms;">
+              <div class="stars" aria-label="Rated 5 out of 5 stars">
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L10 14.8l-5.3 2.8 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+              </div>
+              <blockquote class="testimonial-quote">
+                "Great variety across men's casuals and festive attire without feeling overwhelming. Every piece feels
+                cleanly curated and fairly priced."
+              </blockquote>
+              <footer class="testimonial-author">
+                <span class="author-name">Imran Qureshi</span>
+                <span class="author-meta">Returning Customer · Sample Review</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- J. Newsletter Section -->
+      <section class="section section-dark newsletter-section" aria-labelledby="newsletter-heading">
+        <div class="container newsletter-inner reveal">
+          <div class="newsletter-copy">
+            <p class="section-kicker kicker-gold">The Style Dispatch</p>
+            <h2 class="section-title title-light" id="newsletter-heading">Stay in Style</h2>
+            <p class="newsletter-text">
+              Subscribe to receive updates about new collections, exclusive offers, and the latest fashion trends.
+            </p>
+          </div>
+
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <div class="newsletter-input-row">
+              <label for="newsletter-email" class="sr-only">Email address</label>
+              <input
+                type="email"
+                id="newsletter-email"
+                name="email"
+                placeholder="Enter your email address"
+                autocomplete="email"
+                required
+              />
+              <button type="submit" class="btn btn-gold">Subscribe</button>
+            </div>
+            <p class="form-feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <!-- K. Contact Section -->
+      <section class="section section-ivory" id="contact" aria-labelledby="contact-heading">
+        <div class="container contact-grid">
+          <div class="contact-info reveal">
+            <p class="section-kicker">Store &amp; Inquiries</p>
+            <h2 class="section-title" id="contact-heading">Let's Connect</h2>
+            <p class="contact-intro">
+              Looking for styling advice, store visit timing, or family festive wardrobe assistance? Reach out to our
+              team or visit our showroom.
+            </p>
+
+            <dl class="contact-details-list">
+              <div class="contact-detail">
+                <dt>Email</dt>
+                <dd><a href="mailto:hello@aligarments.example">hello@aligarments.example</a></dd>
+              </div>
+              <div class="contact-detail">
+                <dt>Phone</dt>
+                <dd>
+                  <a href="tel:+917020005959">+91 70200 05959</a>
+                  <span class="sep" aria-hidden="true">/</span>
+                  <a href="tel:+918329967818">+91 83299 67818</a>
+                </dd>
+              </div>
+              <div class="contact-detail">
+                <dt>Address</dt>
+                <dd>Aligarments Flagship Store, [Main Market Road, City, Maharashtra, India]</dd>
+              </div>
+              <div class="contact-detail">
+                <dt>Store Hours</dt>
+                <dd>Monday – Sunday, 10:30 AM – 9:30 PM</dd>
+              </div>
+            </dl>
+
+            <div class="social-row" aria-label="Aligarments social media">
+              <a
+                href="https://www.instagram.com/ali_garments_footwear?hvrq=bTJkdmFjdjdya3d6"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="Aligarments on Instagram"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+                </svg>
+                <span>Instagram</span>
+              </a>
+
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="Aligarments on Facebook"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2V3z" />
+                </svg>
+                <span>Facebook</span>
+              </a>
+
+              <a
+                href="https://wa.me/917020005959"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="Chat with Aligarments on WhatsApp"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5z" />
+                  <path d="M9.5 9.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.4.5c.6 1 1.4 1.8 2.4 2.4l.5-.4c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.2.6-.5.8-.5.3-1.4.4-2.5 0-1.5-.5-3.4-2.1-4.3-3.7-.7-1.1-.7-2.2-.3-2.9z" />
+                </svg>
+                <span>WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" style="--stagger: 120ms;" novalidate>
+            <div class="form-row-two">
+              <div class="form-field">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="Your name" autocomplete="name" required />
+              </div>
+              <div class="form-field">
+                <label for="contact-phone">Phone Number</label>
+                <input
+                  type="tel"
+                  id="contact-phone"
+                  name="phone"
+                  placeholder="+91 98765 43210"
+                  autocomplete="tel"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-email">Email Address</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message">Message / Store Inquiry</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                placeholder="Tell us which styles or collections you would like to know more about..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-dark btn-full">Send via WhatsApp</button>
+            <p class="form-feedback" id="contact-feedback" role="status" aria-live="polite"></p>
+
+            <div class="wa-preview-box" id="whatsapp-preview-box" hidden>
+              <p class="wa-preview-label">Formatted WhatsApp Message</p>
+              <pre class="wa-preview-text" id="wa-preview-text"></pre>
+              <div class="wa-preview-actions">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-gold btn-sm"
+                  id="wa-direct-link"
+                >
+                  Open WhatsApp Chat
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm" id="wa-copy-btn">Copy Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Demo Google Maps Store Hours & Peak Traffic Graph -->
+        <div class="container store-hours-wrap reveal" id="store-hours-demo">
+          <div class="store-hours-card">
+            <div class="store-hours-header">
+              <div class="store-hours-title-group">
+                <p class="section-kicker">Google Maps Store Profile · Demo</p>
+                <h3 class="store-hours-heading">Store Timings &amp; Peak Busy Hours</h3>
+                <p class="store-hours-subtext">
+                  Illustrative demo schedule showing when the showroom is open daily and which hours experience peak footfall.
+                </p>
+              </div>
+
+              <div class="store-hours-actions">
+                <div class="store-live-meta">
+                  <span class="store-live-status" id="store-live-status">Open Daily · 10:30 AM – 9:30 PM</span>
+                  <span class="store-demo-note">Sample Google Maps Crowd Graph</span>
+                </div>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Ali+Garments"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-dark btn-sm map-directions-link"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <path d="M12 21s-6-5.3-6-10.5a6 6 0 1 1 12 0C18 15.7 12 21 12 21z" />
+                    <circle cx="12" cy="10.5" r="2.2" />
+                  </svg>
+                  <span>View on Google Maps</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="day-selector-row">
+              <div class="day-tabs" role="tablist" aria-label="Select day of week to view store crowd graph">
+                <button type="button" class="day-tab" role="tab" data-day="mon" aria-selected="false">Mon</button>
+                <button type="button" class="day-tab" role="tab" data-day="tue" aria-selected="false">Tue</button>
+                <button type="button" class="day-tab" role="tab" data-day="wed" aria-selected="false">Wed</button>
+                <button type="button" class="day-tab" role="tab" data-day="thu" aria-selected="false">Thu</button>
+                <button type="button" class="day-tab" role="tab" data-day="fri" aria-selected="false">Fri</button>
+                <button type="button" class="day-tab" role="tab" data-day="sat" aria-selected="false">Sat</button>
+                <button type="button" class="day-tab" role="tab" data-day="sun" aria-selected="false">Sun</button>
+              </div>
+
+              <div class="busy-legend" aria-label="Traffic intensity legend">
+                <span class="legend-item">
+                  <span class="legend-swatch is-peak" aria-hidden="true"></span>
+                  <span>Peak Busy</span>
+                </span>
+                <span class="legend-item">
+                  <span class="legend-swatch is-moderate" aria-hidden="true"></span>
+                  <span>Moderate</span>
+                </span>
+                <span class="legend-item">
+                  <span class="legend-swatch is-quiet" aria-hidden="true"></span>
+                  <span>Relaxed</span>
+                </span>
+                <span class="legend-item">
+                  <span class="legend-swatch is-closed" aria-hidden="true"></span>
+                  <span>Closed</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="busy-readout" id="busy-readout" aria-live="polite">
+              Select an hour bar below to inspect typical crowd levels and opening timings.
+            </div>
+
+            <div class="busy-chart-scroll">
+              <div class="busy-chart" id="busy-chart" role="group" aria-label="Hourly store traffic chart from 10 AM to 10 PM"></div>
+            </div>
+
+            <div class="hours-summary-grid">
+              <div class="hours-summary-item">
+                <span class="hours-summary-label">Opening Hours</span>
+                <strong class="hours-summary-value" id="summary-open-hours">10:30 AM – 9:30 PM</strong>
+              </div>
+              <div class="hours-summary-item">
+                <span class="hours-summary-label">Busiest Window</span>
+                <strong class="hours-summary-value is-peak-text" id="summary-peak-window">6:00 PM – 8:30 PM</strong>
+              </div>
+              <div class="hours-summary-item">
+                <span class="hours-summary-label">Quiet / Relaxed Visit</span>
+                <strong class="hours-summary-value" id="summary-quiet-window">11:00 AM – 2:30 PM</strong>
+              </div>
+            </div>
+
+            <div class="weekly-schedule-strip" aria-label="Weekly opening schedule">
+              <p class="weekly-schedule-title">Weekly Opening Schedule (Demo)</p>
+              <dl class="weekly-schedule-grid" id="weekly-schedule-grid">
+                <div class="weekly-day" data-week-day="mon"><dt>Mon</dt><dd>10:30 AM – 9:30 PM</dd></div>
+                <div class="weekly-day" data-week-day="tue"><dt>Tue</dt><dd>10:30 AM – 9:30 PM</dd></div>
+                <div class="weekly-day" data-week-day="wed"><dt>Wed</dt><dd>10:30 AM – 9:30 PM</dd></div>
+                <div class="weekly-day" data-week-day="thu"><dt>Thu</dt><dd>10:30 AM – 9:30 PM</dd></div>
+                <div class="weekly-day" data-week-day="fri"><dt>Fri</dt><dd>10:30 AM – 9:30 PM</dd></div>
+                <div class="weekly-day" data-week-day="sat"><dt>Sat</dt><dd>10:30 AM – 9:30 PM</dd></div>
+                <div class="weekly-day" data-week-day="sun"><dt>Sun</dt><dd>10:30 AM – 9:30 PM</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Owner Section -->
+      <section class="section section-beige owner-section" id="owner" aria-labelledby="owner-heading">
+        <div class="container">
+          <div class="owner-card reveal">
+            <div class="owner-avatar-wrap">
+              <div class="owner-avatar img-shell">
+                <img
+                  src="/assets/aistudio/image_8470ca5f.png"
+                  alt="Portrait representing the founder and owner of Aligarments"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  class="pos-owner"
+                />
+              </div>
+            </div>
+
+            <div class="owner-info">
+              <p class="section-kicker">Founder &amp; Proprietor</p>
+              <h2 class="section-title" id="owner-heading">Meet the Owner</h2>
+              <p class="owner-meta">
+                <span>[Owner Name]</span>
+                <span aria-hidden="true">·</span>
+                <span>Age: [Owner Age]</span>
+                <span aria-hidden="true">·</span>
+                <span>Since 2015</span>
+              </p>
+              <p class="owner-desc">
+                Leading Aligarments since 2015 with a personal dedication to refined fabrics, comfortable everyday
+                tailoring, and warm hospitality for every customer visiting our store.
+              </p>
+              <a
+                href="https://wa.me/917020005959?text=Hello%20Aligarments%2C%20I%20would%20like%20to%20connect%20with%20the%20owner%20regarding%20your%20collection."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-editorial owner-wa-link"
+              >
+                <span>Message Owner on WhatsApp</span>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M4 10h12M11 5l5 5-5 5" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- L. Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-wordmark">Aligarments</a>
+          <p class="footer-desc">
+            Contemporary men's wear, women's ensembles, and everyday essentials designed for comfort, longevity, and
+            understated elegance since 2015.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#collections">Collection</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#owner">Owner</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Store</h3>
+          <ul class="footer-links">
+            <li><a href="#collections">Explore Our Collection</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#owner">Meet the Owner</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Connect</h3>
+          <ul class="footer-links">
+            <li><a href="tel:+917020005959">+91 70200 05959</a></li>
+            <li><a href="mailto:hello@aligarments.example">hello@aligarments.example</a></li>
+            <li><span>[Main Market Road, City, India]</span></li>
+          </ul>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/ali_garments_footwear?hvrq=bTJkdmFjdjdya3d6" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+              </svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2V3z" />
+              </svg>
+            </a>
+            <a href="https://wa.me/917020005959" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 Aligarments. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Back-to-Top Button -->
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
+    </button>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>

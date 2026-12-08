@@ -1,0 +1,6 @@
+{
+  "name": "Aligarments — Contemporary Fashion & Garments",
+  "description": "Aligarments offers curated men's wear, women's fashion, and contemporary seasonal collections crafted for comfort, style, and everyday confidence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
